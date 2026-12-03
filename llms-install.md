@@ -1,4 +1,4 @@
-# GenPPT MCP Server — Automated Installation Guide
+# GenPPT MCP Server: Automated Installation Guide
 
 This guide is written for AI coding agents (Cline, Cursor, Claude Code, Codex, Windsurf, etc.) to install and configure the GenPPT MCP server automatically. Follow the steps in order.
 
