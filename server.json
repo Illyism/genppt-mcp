@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.genppt/mcp",
   "title": "GenPPT",
-  "description": "Generate AI slide decks and export native PowerPoint (.pptx) and PDF presentations from chat.",
-  "version": "1.0.0",
+  "description": "Create, revise, and export visual PowerPoint (.pptx), native Editable PowerPoint, PDF, and social carousel presentations with OAuth 2.1, MCP Apps UI, and prompts.",
+  "version": "1.5.0",
   "websiteUrl": "https://genppt.com",
   "repository": {
     "url": "https://github.com/Illyism/genppt-mcp",

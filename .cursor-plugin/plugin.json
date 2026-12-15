@@ -1,13 +1,37 @@
 {
   "name": "genppt",
+  "displayName": "GenPPT",
   "version": "1.0.0",
-  "description": "Generate AI slide decks, pitch decks, and export PowerPoint (.pptx) & PDF presentations in Cursor.",
+  "description": "Create, revise, and export visual presentation decks and social carousels as PowerPoint (.pptx), native Editable PowerPoint, PDF, or slide images with GenPPT.",
   "author": {
-    "name": "GenPPT",
-    "url": "https://genppt.com"
+    "name": "Superleuk LLC",
+    "email": "support@genppt.com"
   },
-  "homepage": "https://genppt.com",
-  "repository": "https://github.com/Illyism/genppt-mcp",
-  "keywords": ["presentations", "powerpoint", "pptx", "pitch-deck", "slides", "mcp"],
-  "logo": "assets/logo.svg"
+  "publisher": "Superleuk LLC",
+  "homepage": "https://genppt.com/docs/mcp",
+  "repository": "https://github.com/Illyism/genppt-claude-plugin",
+  "license": "MIT",
+  "logo": "assets/icon.png",
+  "category": "productivity",
+  "keywords": [
+    "presentations",
+    "powerpoint",
+    "pptx",
+    "slides",
+    "pitch-deck",
+    "carousel",
+    "pdf",
+    "mcp"
+  ],
+  "tags": [
+    "slides",
+    "powerpoint",
+    "presentations",
+    "pitch-deck",
+    "carousel",
+    "mcp"
+  ],
+  "commands": "./commands/",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
 }
