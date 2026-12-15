@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.genppt/mcp",
   "title": "GenPPT",
-  "description": "Create, revise, and export visual PowerPoint (.pptx), native Editable PowerPoint, PDF, and social carousel presentations with OAuth 2.1, MCP Apps UI, and prompts.",
+  "description": "Create, revise, and export visual PowerPoint (.pptx), Editable PPTX, PDF, and carousel decks.",
   "version": "1.5.0",
   "websiteUrl": "https://genppt.com",
   "repository": {
